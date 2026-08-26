@@ -6,14 +6,14 @@ permalink: /publications/
 <div class="section-block">
 <h2><span class="lang-ja">論文</span><span class="lang-en">Papers</span></h2>
 
-{% assign submitted = site.data.publications | where: "status", "submitted" %}
-{% if submitted.size > 0 %}
-<h3><span class="lang-ja">投稿中</span><span class="lang-en">Submitted</span></h3>
+{% assign in_progress = site.data.publications | where_exp: "p", "p.status != 'published'" %}
+{% if in_progress.size > 0 %}
+<h3><span class="lang-ja">投稿中・査読中</span><span class="lang-en">Submitted / In Review</span></h3>
 <ul class="pub-list">
-{% for p in submitted %}
+{% for p in in_progress %}
   <li class="pub-item">
     <span class="pub-detail">
-      {{ p.authors }} ({{ p.year }}). {{ p.title }}, {% if p.journal %}<span class="pub-journal">{{ p.journal }}</span>, {% endif %}submitted.
+      {{ p.authors }} ({{ p.year }}). {{ p.title }}, {% if p.journal %}<span class="pub-journal">{{ p.journal }}</span>, {% endif %}{{ p.status }}.
     </span>
   </li>
 {% endfor %}
