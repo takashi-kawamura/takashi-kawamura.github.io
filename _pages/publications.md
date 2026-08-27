@@ -14,6 +14,7 @@ permalink: /publications/
   <li class="pub-item">
     <span class="pub-detail">
       {{ p.authors }} ({{ p.year }}). {{ p.title }}, {% if p.journal %}<span class="pub-journal">{{ p.journal }}</span>, {% endif %}{{ p.status }}.
+      {% if p.preprint %}<a class="pub-doi" href="{{ p.preprint }}" target="_blank"><span class="lang-ja">プレプリント</span><span class="lang-en">Preprint</span></a>{% endif %}
     </span>
   </li>
 {% endfor %}

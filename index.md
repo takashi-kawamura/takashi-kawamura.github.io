@@ -36,6 +36,7 @@
 <ul>
   <li><a href="https://scholar.google.com/citations?hl=ja&view_op=list_works&gmla=AH8HC4zQwnGoCtlwWpcZoyIPm4R1MfpuoPhSv7kGbsxmZf6QcPkE1p3KkAQjciAsmJ6LFnodbYuRXHjnCHQFGnDxeIAN7NVZPpsF_UVbLZtIh9Y&user=sjM8564AAAAJ" target="_blank">Google Scholar</a></li>
   <li><a href="https://orcid.org/0009-0002-2456-3951" target="_blank">ORCiD</a></li>
+  <li><a href="https://www.researchgate.net/profile/Takashi-Kawamura-4?ev=hdr_xprf" target="_blank">ResearchGate</a></li>
   <li><a href="https://tayo.jp/users/PjeWvDZP3AgCOHCSRaDcfEWZ3Rt1" target="_blank">tayo</a></li>
   <li><a href="https://www.eps.s.u-tokyo.ac.jp/" target="_blank">東京大学 理学系研究科 地球惑星科学専攻</a></li>
   <li><a href="https://gcd.atmos.rcast.u-tokyo.ac.jp/kosaka_lab/" target="_blank">グローバル気候力学研究室（小坂研）</a></li>
@@ -79,6 +80,7 @@ I am studying climate dynamics at the University of Tokyo. I am interested in ho
 <ul>
   <li><a href="https://scholar.google.com/citations?hl=ja&view_op=list_works&gmla=AH8HC4zQwnGoCtlwWpcZoyIPm4R1MfpuoPhSv7kGbsxmZf6QcPkE1p3KkAQjciAsmJ6LFnodbYuRXHjnCHQFGnDxeIAN7NVZPpsF_UVbLZtIh9Y&user=sjM8564AAAAJ" target="_blank">Google Scholar</a></li>
   <li><a href="https://orcid.org/0009-0002-2456-3951" target="_blank">ORCiD</a></li>
+  <li><a href="https://www.researchgate.net/profile/Takashi-Kawamura-4?ev=hdr_xprf" target="_blank">ResearchGate</a></li>
   <li><a href="https://tayo.jp/users/PjeWvDZP3AgCOHCSRaDcfEWZ3Rt1" target="_blank">tayo</a></li>
   <li><a href="https://www.eps.s.u-tokyo.ac.jp/" target="_blank">Dept. of Earth and Planetary Science, The University of Tokyo</a></li>
   <li><a href="https://gcd.atmos.rcast.u-tokyo.ac.jp/kosaka_lab/" target="_blank">Global Climate Dynamics Lab (Kosaka Lab)</a></li>
