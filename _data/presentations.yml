@@ -85,6 +85,15 @@
 
 - category: domestic
   type: oral
+  date: "2026.10"
+  lang: ja
+  venue: "日本気象学会2026年度秋季大会"
+  city: "京都"
+  authors: "川村岳, 小坂優"
+  title: "地球温暖化に伴う冬季北大西洋振動の振幅変化：大気内部変動の弱化とENSO遠隔影響の強化の競合"
+
+- category: domestic
+  type: oral
   date: "2025.11"
   lang: ja
   venue: "日本気象学会2025年度秋季大会"
