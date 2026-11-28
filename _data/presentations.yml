@@ -6,6 +6,15 @@
 # award (optional, bilingual): shown with a star marker
 
 - category: international
+  type: oral
+  date: "2026.10"
+  lang: en
+  venue: "Asian Conference on Meteorology 2026 (ACM2026)"
+  city: "Gyeongju"
+  authors: "Kawamura T., Y. Kosaka, and S.-I. An"
+  title: "Hysteresis of North Atlantic Oscillation variability in a CO2 removal scenario"
+
+- category: international
   type: poster
   date: "2026.8"
   lang: en
