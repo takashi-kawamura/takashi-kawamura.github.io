@@ -6,6 +6,15 @@
 # award (optional, bilingual): shown with a star marker
 
 - category: international
+  type: poster
+  date: "2026.12"
+  lang: en
+  venue: "AGU26 Annual Meeting"
+  city: "San Francisco"
+  authors: "Kawamura T., Y. Kosaka, S. Okajima, and H. Nakamura"
+  title: "Projected Weakening of North Atlantic Oscillation Linked to Reduced Land–Sea Thermal Contrast"
+
+- category: international
   type: oral
   date: "2026.10"
   lang: en
